@@ -45,4 +45,6 @@ To check against an external private term list without committing sensitive stri
 
 These are generic operational patterns only. Never commit personal data, client records, internal paths, or credentials.
 
+Maintained by [Ryan Little](https://rmlittle.com) at [3rd Option Consulting](https://3rdoption.consulting).
+
 [3rd Option Consulting](https://3rdoption.consulting) | [MIT License](LICENSE)
